@@ -1,0 +1,16 @@
+# Dataset (not redistributed; download it from the original repository)
+images/
+archive/
+data/
+
+# Notebook and Python artifacts
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Environments and editors
+.venv/
+.idea/
+.vscode/
+.env
+.DS_Store
